@@ -1,0 +1,11 @@
+# Humanoid Multi-Character Emotional Voice System
+- **Strict Speaker Switching:** When dialogue alternates between Narrator, Male Warrior/King, Female Queen/Goddess, and Elder Sage, switch neural voice + pitch + rate + emotion cadence on EVERY single turn.
+- **8-Emotion Prosody Matrix:**
+  - `awe`: slow (-6% rate), deep resonance (-12Hz), 0.40s pause after reveal
+  - `wrath`: sharp (+8% rate), punchy emphasis, 0.15s tight cut
+  - `whisper`: soft, intimate (-10% rate), close-mic feel, 0.35s suspense pause
+  - `grief`: gentle, trailing (-12% rate), 0.50s breath pause
+  - `warning`: urgent (+4% rate), gravelly tension
+  - `divine`: calm baritone (-18Hz), subtle 8% temple reverb tail
+  - `mystery`: measured (-4% rate), rising inflection before twist
+  - `triumph`: resonant, lifted energy (+6% rate)

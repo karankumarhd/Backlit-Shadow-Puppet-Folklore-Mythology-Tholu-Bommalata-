@@ -1,0 +1,88 @@
+{
+  "title": "The Unbroken Vow of Kurukshetra",
+  "language": "hinglish",
+  "style": "tholu_bommalata_jewel",
+  "cast": {
+    "NARRATOR": {
+      "voice": "hi-IN-MadhurNeural",
+      "gender": "male_baritone",
+      "base_pitch": -14,
+      "base_rate": 0
+    },
+    "WARRIOR": {
+      "voice": "en-IN-PrabhatNeural",
+      "gender": "male_heroic",
+      "base_pitch": 4,
+      "base_rate": 4
+    },
+    "QUEEN": {
+      "voice": "hi-IN-SwaraNeural",
+      "gender": "female_regal",
+      "base_pitch": 6,
+      "base_rate": 2
+    },
+    "SAGE": {
+      "voice": "hi-IN-MadhurNeural",
+      "gender": "male_elder",
+      "base_pitch": -22,
+      "base_rate": -8
+    }
+  },
+  "lines": [
+    {
+      "id": 1,
+      "speaker": "NARRATOR",
+      "emotion": "mystery",
+      "text": "Kurukshetra ki us aakhiri raat, jab aasman laal angaaron se jal raha tha, ek aisa shraap jaaga jise koi dhanush nahi rok saka.",
+      "scene": "burning_horizon",
+      "camera": "slow_push_in",
+      "jewel_accent": "ruby",
+      "sfx": "shankh_distant",
+      "pause_after": 0.35
+    },
+    {
+      "id": 2,
+      "speaker": "QUEEN",
+      "emotion": "warning",
+      "text": "Ruk jaiye Rajkumar! Agar suryast se pehle yeh teer chhuta, toh jeet kar bhi sab kuch jal jayega!",
+      "scene": "palace_arch",
+      "camera": "tight_closeup",
+      "jewel_accent": "firoza",
+      "sfx": "ghungroo_rush",
+      "pause_after": 0.2
+    },
+    {
+      "id": 3,
+      "speaker": "WARRIOR",
+      "emotion": "wrath",
+      "text": "Kshatriya ka vachan maut se bada hota hai Devi! Aaj ya toh dharm rahega, ya meri raakh!",
+      "scene": "bow_draw",
+      "camera": "battle_shake",
+      "jewel_accent": "ruby",
+      "sfx": "bowstring_twang",
+      "pause_after": 0.25
+    },
+    {
+      "id": 4,
+      "speaker": "SAGE",
+      "emotion": "divine",
+      "text": "Suno putra... jo astra krodh se chalta hai, wo shatru se pehle apna maarg bhool jata hai.",
+      "scene": "yagna_fire",
+      "camera": "tilt_reveal",
+      "jewel_accent": "gold",
+      "sfx": "temple_bell",
+      "pause_after": 0.45
+    },
+    {
+      "id": 5,
+      "speaker": "NARRATOR",
+      "emotion": "awe",
+      "text": "Aur us ek pal mein, aag ki chingariyan tham gayin... par us shraap ki goonj aaj bhi us mandir ke pattharon mein sunai deti hai.",
+      "scene": "moonlit_temple",
+      "camera": "pull_back",
+      "jewel_accent": "firoza",
+      "sfx": "dhol_fade",
+      "pause_after": 0.3
+    }
+  ]
+}
